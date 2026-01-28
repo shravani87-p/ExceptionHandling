@@ -1,0 +1,24 @@
+package exception;
+
+import java.util.Scanner;
+
+public class BasicExcptionProgram {
+public static void main(String[] args) {
+	Scanner scn=new Scanner(System.in);
+	System.out.println("Enter 1st num: ");
+	int num1=scn.nextInt();
+	
+	System.out.println("Enter 2nd num: ");
+	int num2=scn.nextInt();
+	
+	System.out.println("Operation is started");
+	try {
+		System.out.println(num1/num2);
+	}catch(ArithmeticException a)
+	{
+		System.out.println("Number can't divide by zero");
+	}
+	
+	System.out.println("Operation is ended");
+}
+}
