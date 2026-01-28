@@ -1,0 +1,24 @@
+package exception;
+
+class Animal{
+	
+	
+}
+class Lion extends Animal{
+	
+}
+public class ClassCastExceptionExample {
+public static void main(String[] args) {
+//	Animal a=new Lion();
+	Animal a=new Animal();
+// when we wont to execute catch block then in upcasting at the place of lion we can write Animal
+	try {
+	Lion l=(Lion)a;
+	System.out.println("Try block will get executed");
+	}catch(ClassCastException c)
+	{
+		System.out.println("We can't do down casting without upcasting");
+	}
+	
+}
+}
